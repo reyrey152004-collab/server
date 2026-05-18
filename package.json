@@ -1,0 +1,14 @@
+{
+  "name": "exe-data-server",
+  "version": "1.0.0",
+  "description": "Simple server for EXE clients to save data online.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "morgan": "^1.10.0",
+    "cors": "^2.8.5"
+  }
+}

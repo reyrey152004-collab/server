@@ -1,0 +1,19 @@
+node_modules/
+data/
+
+# Environment variables - NEVER commit these!
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
